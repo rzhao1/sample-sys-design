@@ -1,0 +1,73 @@
+{
+  "asOf": "2025-01-17T06:32:45Z",
+  "pairwiseCorr": {
+    "rows": [
+      "LMM",
+      "FSA",
+      "FSA_ALT",
+      "STM"
+    ],
+    "cols": [
+      "LMM",
+      "FSA",
+      "FSA_ALT",
+      "STM"
+    ],
+    "values": [
+      [
+        1,
+        0.35,
+        0.42,
+        0.72
+      ],
+      [
+        0.35,
+        1,
+        0.85,
+        0.42
+      ],
+      [
+        0.42,
+        0.85,
+        1,
+        0.48
+      ],
+      [
+        0.72,
+        0.42,
+        0.48,
+        1
+      ]
+    ]
+  },
+  "tailCorr": {
+    "lowerTailPct": 0.05,
+    "upperTailPct": 0.95,
+    "pairs": [
+      {
+        "pair": "FSA × FSA_ALT",
+        "normalCorr": 0.85,
+        "tailCorr": 0.92,
+        "diff": 0.07
+      }
+    ]
+  },
+  "factorCrowding": [
+    {
+      "factor": "Market Beta",
+      "exposure": 0.85,
+      "podCount": 8,
+      "crowding": 0.78,
+      "severity": "HIGH"
+    }
+  ],
+  "diversification": {
+    "ratio": 1.85,
+    "effectivePod": 8.5,
+    "activePod": 12,
+    "herfindahl": 0.142,
+    "maxWeightPct": 0.25,
+    "top3WeightPct": 0.6,
+    "top5WeightPct": 0.78
+  }
+}

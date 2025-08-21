@@ -1,0 +1,15 @@
+{
+  "asOf": "2025-01-17",
+  "rows": [
+    {
+      "podId": "stm_004",
+      "total": 95,
+      "returnScore": 98,
+      "riskScore": 92,
+      "stabilityScore": 95,
+      "efficiencyScore": 94,
+      "grade": "A",
+      "advice": "维持当前配置"
+    }
+  ]
+}

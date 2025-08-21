@@ -1,0 +1,45 @@
+{
+  "asOf": "2025-01-17T06:32:45Z",
+  "rows": [
+    {
+      "podId": "lmm_001",
+      "family": "LMM",
+      "current": 2500000,
+      "kelly": 3200000,
+      "riskParity": 2800000,
+      "meanVariance": 3000000,
+      "adjustFactor": 1.15,
+      "newAllocation": 2900000,
+      "deltaPct": 0.16
+    },
+    {
+      "podId": "fsa_alt_003",
+      "family": "FSA_ALT",
+      "current": 5000000,
+      "kelly": 3500000,
+      "riskParity": 4200000,
+      "meanVariance": 3800000,
+      "adjustFactor": 0.75,
+      "newAllocation": 3800000,
+      "deltaPct": -0.24
+    }
+  ],
+  "decision": {
+    "expectedImprovement": {
+      "sharpeFrom": 1.92,
+      "sharpeTo": 2.15,
+      "varFromPct": 0.024,
+      "varToPct": 0.021,
+      "divFrom": 1.85,
+      "divTo": 2.1,
+      "healthFrom": 84,
+      "healthTo": 88
+    },
+    "executionCost": {
+      "turnoverPct": 0.18,
+      "slippage": 45000,
+      "commission": 12000,
+      "etaHours": 2
+    }
+  }
+}

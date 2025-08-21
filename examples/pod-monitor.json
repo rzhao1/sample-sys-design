@@ -1,0 +1,16 @@
+{
+  "asOf": "2025-01-17T06:32:45Z",
+  "snapshots": [
+    {
+      "ts": "2025-01-17T06:32:00Z",
+      "podId": "lmm_001",
+      "family": "LMM",
+      "holdings": 12,
+      "grossExposure": 2300000,
+      "netExposure": 1800000,
+      "turnoverPct": 0.45,
+      "slippagePct": 0.0002,
+      "status": "ACTIVE"
+    }
+  ]
+}

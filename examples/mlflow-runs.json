@@ -1,0 +1,15 @@
+{
+  "asOf": "2025-01-17T06:32:45Z",
+  "runs": [
+    {
+      "name": "multi_pod_demo_cio",
+      "versionHash": "7f3a8b2c",
+      "status": "RUNNING",
+      "startTime": "2025-01-17T04:00:00Z",
+      "duration": "02:32:45",
+      "params": "total_capital=$50M, risk_limit=0.02",
+      "metrics": "sharpe=1.92, var=0.024",
+      "artifactsAvailable": true
+    }
+  ]
+}

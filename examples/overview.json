@@ -1,0 +1,93 @@
+{
+  "asOf": "2025-01-17T06:32:45Z",
+  "executive": {
+    "totalCapital": 50000000,
+    "allocationUsedPct": 85,
+    "dailyPnl": 425000,
+    "dailyRetPct": 0.0085,
+    "portfolioVaR95Pct": 0.024,
+    "portfolioVaRAmount": 1200000,
+    "overallRiskScore": 0.68,
+    "diversificationRatio": 1.85,
+    "riskBudgetUsedPct": 68,
+    "sharpe": 1.92,
+    "activePods": {
+      "active": 12,
+      "total": 15
+    }
+  },
+  "pods": [
+    {
+      "podId": "lmm_001",
+      "family": "LMM",
+      "fundsMillion": 2.5,
+      "dailyRetPct": 0.012,
+      "sharpe": 2.15,
+      "drawdownPct": -0.082,
+      "varPct": 0.018,
+      "healthScore": 92
+    },
+    {
+      "podId": "fsa_alt_003",
+      "family": "FSA_ALT",
+      "fundsMillion": 5.0,
+      "dailyRetPct": -0.0032,
+      "sharpe": 0.95,
+      "drawdownPct": -0.123,
+      "varPct": 0.032,
+      "healthScore": 72
+    }
+  ],
+  "riskBudgets": {
+    "varPct": 68,
+    "volatilityPct": 52,
+    "concentrationPct": 75,
+    "leveragePct": 40
+  },
+  "crowdingPairs": [
+    {
+      "pair": "FSA × FSA_ALT",
+      "correlation": 0.85
+    }
+  ],
+  "alerts": [
+    {
+      "alertId": "al-1",
+      "podId": "fsa_alt_003",
+      "type": "DRAWDOWN_LIMIT",
+      "severity": "CRITICAL",
+      "message": "回撤 -12.3% (> -10%)",
+      "data": {
+        "current": -0.123,
+        "threshold": -0.1
+      },
+      "occurredAt": "2025-01-17T06:30:00Z"
+    }
+  ],
+  "globalRisk": {
+    "var95Pct": 0.024,
+    "cvarPct": 0.031,
+    "expectedShortfallPct": 0.038,
+    "concentration": 0.35,
+    "avgCorr": 0.42,
+    "maxCorr": 0.85,
+    "tailCorr": 0.55,
+    "systemicRisk": 0.62,
+    "leverage": 1.2,
+    "betaStability": 0.82,
+    "volStability": 0.75,
+    "riskGrade": "B"
+  },
+  "actions": [
+    {
+      "key": "REBALANCE",
+      "label": "执行再平衡",
+      "enabled": true
+    },
+    {
+      "key": "KELLY_OPT",
+      "label": "Kelly优化",
+      "enabled": true
+    }
+  ]
+}
